@@ -1,9 +1,9 @@
 # Application structure
 
-The application is structured as follow, a script called ``` main.py ``` contains the code of the home page and is the entrance point for the application. The others pages are located in a folder ```pages```, we can access them through the sidebar.
-The folder images contains the images loaded by the app.
-The folder notebooks contains the notebook version of the FOM.
-The file requirements.txt contains every dependencies required by the application, this file can be used by a user to set up an environment able to run the app but is also used by Streamlit cloud to get all the required dependencies.
+The application is structured as follow, a script called ``` main.py ``` contains the code of the home page and is the entrance point for the application. The other pages are located in a folder ```pages```; we can access them through the sidebar.
+The folder images contain the images loaded by the app.
+The folder notebooks contain the notebook version of the FOM.
+The file requirements.txt contains every dependency required by the application, this file can be used by a user to set up an environment able to run the app but is also used by Streamlit cloud to get all the required dependencies.
 
 # The pages
 
