@@ -1,10 +1,10 @@
 # Dash
 
-So far, a small prototype have developed with Dash; it allow to switch between the two FOM thanks to a sidebar.
+So far, a small prototype has been developed with Dash; it allows to switch between the two FOM thanks to a sidebar.
 
 <img src='https://github.com/Salander619/AppStreamlit/assets/78203224/8e44d8c5-99a1-4a61-9746-a9586dc17ba3' width='400' height='300'>
 
-Dash is a framework that allow much more personalization than Streamlit, however, it also require much more code. Many feature and widget are to be recoded in order to be used like the sidebar, widgets, the layout...  Also, the callback between widgets and variables must be written by the user.
+Dash is a framework that allow much more personalization than Streamlit, however, it also require much more code. Many features and widgets are to be recoded in order to be used like the sidebar, widgets, the layout... Also, the callback between widgets and variables must be written by the user.
 
 ## Sidebar
 
