@@ -1,6 +1,6 @@
 # Solara
 
-Solara is a Streamlit alternatives based on the React technology and the Python library Ipywidget. This framework aim to allow the creation of complex and personnalizable applications while remaining easy to handle. We can say that the aim of Solara is to have the upsides of both Dash and Streamlit.
+Solara is a Streamlit alternative based on the React technology and the Python library Ipywidget. This framework aim to allow the creation of complex and personalizable applications while remaining easy to handle. We can say that the aim of Solara is to have the upsides of both Dash and Streamlit.
 
 A page in Solara is a function located in a file and marked with the decorator ```@solara.component```. In the page function, we can call the widget provided by Solara, like buttons, sliders, text zone... 
 An example of Solara page applied to the first plot of the sensitivity curves could be:
@@ -70,7 +70,7 @@ The result is as follow:
 
 <img src='https://github.com/Salander619/AppStreamlit/assets/78203224/7d160b9a-7f09-494c-99d3-f66dec93bbb2' width=500 height=300>
 
-The code of the sidebar is fairly simple, it only require to use ```with solara.Sidebar():``` to indicate what we want in the sidebar.
+The code of the sidebar is fairly simple, it only requires to use ```with solara.Sidebar():``` to indicate what we want in the sidebar.
 
 For the widgets, we can access to the return value by creating a global variable called a reactive variable in solara with the syntax ```mission_duration = solara.reactive(5.0)``` and passing this variable to the widget to update it.
 ```python
@@ -89,7 +89,7 @@ The structure off the app is also quite simple; all the pages are located in a f
 ```bash
 solara run ./pages
 ```
-Where pages is the name of the folder. Solara provide a navigation bar to navigate between pages. 
+Where ```pages`` is the name of the folder. Solara provide a navigation bar to navigate between pages. 
 
 <img src='https://github.com/Salander619/AppStreamlit/assets/78203224/2181cbc2-d692-4662-bb09-9733d7619756' width='600' height='150'>
 
