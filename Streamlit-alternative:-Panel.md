@@ -7,7 +7,7 @@ So far, we have developed a smaller prototype of application:
 
 ## Page creation
 
-The structure off a Panel app is not the same than Streamlit ones; with Panel every page must be a class and must be putted in a dictionary in the main script for being rendered (the location of the pages themselves is not relevant), plus the main script is not a page but a launching code that store the pages and initialize the widgets.
+The structure off a Panel app is not the same than Streamlit ones; with Panel every page must be a class and must be putted in a dictionary in the main script for being rendered (the location of the pages themselves is not relevant) plus the main script is not a page but a launching code that store the pages and initialize the widgets.
 For instance the class of the waterfall plot is as follow:
 ```python
 class PageWaterfall:
@@ -45,12 +45,12 @@ class PageWaterfall:
         self.fig2["layout"]["xaxis"].title = "Total mass"
  
     def view(self):
-        """ Diplay the plot in the page """
+        """ Display the plot in the page """
         return pn.Column("# Page waterfall", pn.pane.Plotly(self.fig2))
 ```
 Here, the attributes are the plotly figures and the method view allow to display it in the layout. The output is the above screenshot.
 
-In the main script, the pages created this way are stored in a dictionnary and can be displayed with a function ```show_page()```
+In the main script, the pages created this way are stored in a dictionary and can be displayed with a function ```show_page()```
 
 ```python
 pages = {
@@ -70,7 +70,7 @@ The last line set the page to be rendered on the app launch.
 ## Widget creation and management
 
 Panel layout is organized as a set of column that we can fill with the widget provided by Panel or with text, plot...
-The following code allow to create a sidebar with a button for accessing to the pages.
+The following code allows to create a sidebar with a button for accessing to the pages.
 ```python
 # Define buttons to navigate between pages
 page1_button = pn.widgets.Button(name="Page 1", button_type="primary")
@@ -83,4 +83,4 @@ page2_button.on_click(lambda event: show_page(pages["Page 2"]))
 # Create the sidebar
 sidebar = pn.Column(page1_button, page2_button)
 ```
-As this code is in the main script, it is accessed and displayed by all the pages. If a similar code is runnning on a page, it will be owned by this page only.
+As this code is in the main script, it is accessed and displayed by all the pages. If a similar code is running on a page, it will be owned by this page only.
